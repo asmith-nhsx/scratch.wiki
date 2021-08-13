@@ -1,0 +1,9 @@
+Welcome to the scratch wiki!
+
+@startuml
+
+interface List
+List : int size()
+List : void clear()
+List <|.. ArrayList
+@enduml
